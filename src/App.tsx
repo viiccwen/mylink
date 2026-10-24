@@ -42,9 +42,9 @@ const links: readonly LinkItem[] = [
     icon: TbWorldWww,
   },
   {
-    label: 'Startup',
-    handle: 'Fearyn.ai',
-    href: 'https://fearyn.com',
+    label: 'Bekinets Studio',
+    handle: 'bekinets.com',
+    href: 'https://bekinets.com/',
     icon: TbWorldWww,
   },
   {
