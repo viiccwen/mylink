@@ -36,15 +36,21 @@ const links: readonly LinkItem[] = [
     icon: FaInstagram,
   },
   {
-    label: 'Website',
-    handle: 'vicwen.com',
-    href: 'https://vicwen.com',
-    icon: TbWorldWww,
-  },
-  {
     label: 'Bekinets Studio',
     handle: 'bekinets.com',
     href: 'https://bekinets.com/',
+    icon: TbWorldWww,
+  },
+  {
+    label: 'LinkedIn',
+    handle: 'Guan Hua Wen',
+    href: 'https://www.linkedin.com/in/viiccwen/',
+    icon: FaLinkedin,
+  },
+  {
+    label: 'Website',
+    handle: 'vicwen.com',
+    href: 'https://vicwen.com',
     icon: TbWorldWww,
   },
   {
@@ -52,12 +58,6 @@ const links: readonly LinkItem[] = [
     handle: '@viiccwen',
     href: 'https://github.com/viiccwen',
     icon: FaGithub,
-  },
-  {
-    label: 'LinkedIn',
-    handle: 'Guan Hua Wen',
-    href: 'https://www.linkedin.com/in/viiccwen/',
-    icon: FaLinkedin,
   },
   {
     label: 'Discord',
@@ -169,7 +169,7 @@ function App() {
             </div>
             <h1 className="reveal-item text-3xl font-black tracking-tight text-zinc-50 [--reveal-delay:280ms] sm:text-4xl">Vic Wen</h1>
             <p className="muted-text reveal-item mt-4 max-w-sm text-sm leading-6 text-zinc-300 [--reveal-delay:360ms]">
-              𝗔𝗺𝗲𝗿𝗶𝗰𝗮𝗻𝗼 | 𝗪𝗼𝗿𝗸𝗼𝘂𝘁 | 𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁 𝗥𝗗𝗜
+              𝐁𝐞𝐤𝐢𝐧𝐞𝐭𝐬 𝐒𝐭𝐮𝐝𝐢𝐨 𝐅𝐨𝐮𝐧𝐝𝐞𝐫
             </p>
           </header>
 
