@@ -125,7 +125,7 @@ function App() {
       className={`theme-${theme} relative flex min-h-svh items-center justify-center overflow-x-hidden overflow-y-auto px-5 py-8 transition-colors duration-500 sm:px-8`}
     >
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:44px_44px] opacity-25" />
-      <div className="pointer-events-none absolute -top-32 left-1/2 size-[30rem] -translate-x-1/2 rounded-full bg-violet-500/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-32 left-1/2 size-[30rem] -translate-x-1/2 rounded-full bg-neutral-500/20 blur-3xl" />
 
       <section className="relative z-10 w-full max-w-md">
         <div className="profile-card rounded-[2rem] border border-white/10 bg-white/[0.05] p-5 shadow-2xl shadow-black/25 backdrop-blur-xl sm:p-6">
@@ -144,12 +144,12 @@ function App() {
           <header className="flex flex-col items-center text-center">
             <div className={["avatar-anchor reveal-item relative [--reveal-delay:180ms] transition-[margin] duration-500", isQrOpen ? "mb-[18.5rem]" : "mb-5"].join(' ')}>
               <div className="avatar-float relative">
-                <div className="absolute inset-0 rounded-[1.7rem] bg-violet-400/30 blur-xl" />
+                <div className="absolute inset-0 rounded-[1.7rem] bg-neutral-400/30 blur-xl" />
                 <button
                   aria-controls="profile-qr-popover"
                   aria-expanded={isQrOpen}
                   aria-label={isQrOpen ? 'Hide Vic Wen QR code' : 'Show Vic Wen QR code'}
-                  className="avatar-button relative block rounded-[1.7rem] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-300 focus-visible:ring-offset-4 focus-visible:ring-offset-transparent"
+                  className="avatar-button relative block rounded-[1.7rem] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 focus-visible:ring-offset-4 focus-visible:ring-offset-transparent"
                   onClick={() => setIsQrOpen((current) => !current)}
                   type="button"
                 >
@@ -186,7 +186,7 @@ function App() {
                 >
                   <a href={link.href} rel="noreferrer" target="_blank">
                     <span className="flex min-w-0 items-center gap-3">
-                      <span className="icon-shell flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-violet-200">
+                      <span className="icon-shell flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-neutral-200">
                         <Icon aria-hidden="true" className="size-4.5" />
                       </span>
                       <span className="min-w-0">
